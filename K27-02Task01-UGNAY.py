@@ -1,0 +1,10 @@
+first_name = input("Enter your first name: ")
+last_name = input("Enter your last name: ")
+section = input("Enter your section name: ")
+favorite_subject = input("Enter your favorite subject: ")
+
+print("FORMATTED OUTPUT")
+print("Full Name:", first_name, last_name)
+print("Name Code:", first_name, last_name)
+print("Section:", section)
+print("Favorite Subject:", favorite_subject)
